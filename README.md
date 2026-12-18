@@ -109,16 +109,3 @@ This is an independent implementation; no code from these projects is included.
 
 [MIT](LICENSE). `pc_template.z` is under [CrossSave's MIT license](LICENSE-CrossSave.txt).
 
----
-
-### По-русски
-
-Конвертирует сейвы карьеры NFS Most Wanted (2005) между Xbox 360 / SpeedBreaker и PC v1.3 (в том
-числе Mac-портом NFSMW-port) в обе стороны:
-
-- `python3 x360_to_pc.py <сейв 360>`: из Xbox 360 в PC.
-- `python3 pc_to_x360.py <PC-сейв>`: из PC в Xbox 360.
-
-Переносится вся карьера. Настройки и управление берутся из шаблона платформы, в которую
-конвертируешь. Сейв с тем же именем без `--force` не перезаписывается, а с `--force` старый файл
-сначала копируется в `backups/`. Перед конвертацией закрой игру.
