@@ -1,0 +1,7 @@
+# copies of replaced saves: they are someone's career
+backups/
+# saves must never be committed
+*.xcontent
+__pycache__/
+*.pyc
+.DS_Store

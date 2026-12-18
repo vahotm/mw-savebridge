@@ -1,0 +1,18 @@
+name: check
+on: [push, pull_request]
+jobs:
+  smoke:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ['3.8', '3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m py_compile mwsave.py x360_to_pc.py pc_to_x360.py self_test.py
+      - run: python x360_to_pc.py --help
+      - run: python pc_to_x360.py --help
+      - run: python -c "import sys; sys.path.insert(0, '.'); import mwsave as m; t = m.builtin_pc_template(); assert len(t) == m.PC_BYTES and t[:4] == b'20CM'"
