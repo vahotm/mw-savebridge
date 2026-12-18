@@ -15,7 +15,7 @@ console) and **PC v1.3** (the PC game, or the NFSMW-port Mac port), **both ways*
 
 ## Requirements
 
-Python 3.8 or later. No packages to install.
+Python 3.9 or later. No packages to install.
 
 ## Xbox 360 / SpeedBreaker → PC
 
